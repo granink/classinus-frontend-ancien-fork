@@ -1,3 +1,5 @@
+> **Archived fork snapshot.** This repository is retained for historical reference and is not the active Classinus Frontend source. See the canonical repository: [https://github.com/granink/classinus-frontend](https://github.com/granink/classinus-frontend).
+
 ![Classinus](public/logo-classinus.webp)
 
 # Classinus: Frontend
