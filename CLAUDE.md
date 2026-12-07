@@ -4,7 +4,7 @@
 
 ## Never use double hyphens ("--") in user-visible text
 
-the UI copy style guide prohibits double hyphens used as a substitute for an em dash in any text shown to a user. In practice, never use them in:
+Double hyphens used as a substitute for an em dash are prohibited in any text shown to a user. In practice, never use them in:
 - JSX labels, titles, placeholders, error messages, or button text.
 - Any text inserted dynamically, including text props and generated content.
 
@@ -16,7 +16,7 @@ This is a standing instruction. Check all user-visible text before delivery as p
 
 ## Keep the Classinus FAQ/AEO knowledge base up to date
 
-Whenever a feature, behavior, visual element, button, or icon is added, changed, or removed, update the corresponding SEO/AEO documentation (the `/decouvrir/...` pages and future FAQ/AEO entries) in the same change. Update the documentation in the same change.
+Whenever a feature, behavior, visual element, button, or icon is added, changed, or removed, update the corresponding SEO/AEO documentation (the `/decouvrir/...` pages and future FAQ/AEO entries) in the same change.
 
 ## The agent's overlay layer must stay on top (z-index)
 

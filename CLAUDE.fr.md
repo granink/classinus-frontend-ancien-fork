@@ -4,7 +4,7 @@
 
 ## Jamais de tirets doubles ("--") dans un texte AFFICHÉ
 
-le guide de style interdit les "--" (substitut d'em-dash) dans tout texte
+Les "--" (substitut d'em-dash) sont interdits dans tout texte
 qu'un utilisateur voit à l'écran. Concrètement, jamais dans :
 - un label, titre, placeholder, message d'erreur ou texte de bouton en JSX
 - tout texte injecté dynamiquement (props texte, contenu généré)
@@ -16,14 +16,14 @@ qu'un utilisateur voit à l'écran. Concrètement, jamais dans :
 parenthèse, ou reformuler la phrase.
 
 Cette règle est un standing instruction : la vérifier avant de livrer tout
-texte destiné à être affiché, et doit être vérifiée avant chaque livraison.
+texte destiné à être affiché.
 
 ## Toujours tenir à jour la base FAQ/AEO de Classinus
 
 Dès qu'une fonctionnalité, un comportement, un affichage, un bouton ou une
 icône est ajouté, modifié ou supprimé, la documentation SEO/AEO
 correspondante (pages `/decouvrir/...`, futures entrées FAQ/AEO) doit être
-mise à jour dans le même geste, dans la même modification.
+mise à jour dans le même geste.
 
 ## Couche du haut réservée à l'agent (z-index)
 
