@@ -34,7 +34,6 @@ Point d'entrée central de toute la documentation du frontend Classinus. L'angla
 ## Historique et spécifications du projet
 
 - [État du catalogue Higgsfield](./status/HIGGSFIELD_TODO.fr.md)
-- [Parrainage et crédits d'images gratuits, étape 5](./chantiers/parrainage-credits-images.fr.md)
 - [Skills publics (catalogue et Mes skills)](./chantiers/skills-publics/README.fr.md)
 - [Désactivation de la fonctionnalité Programme](./archive/PROGRAMME_DESACTIVE.fr.md)
 - [Plan du canal en direct sur PC](./specs/plan-canal-en-direct-pc.fr.md)
