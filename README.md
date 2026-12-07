@@ -10,7 +10,7 @@ The frontend repository for **[Classinus](https://classinus.com)**. It contains 
 
 The same interface foundation powers the browser experience, Android and iOS apps, and the Windows desktop app.
 
-[Official website](https://classinus.com) · [Backend repository](https://github.com/petitboura/classinus-backend) · [Français](README.fr.md)
+[Official website](https://classinus.com) · [Backend repository](https://github.com/granink/classinus-backend) · [Français](README.fr.md)
 
 ## What's included
 
@@ -84,7 +84,7 @@ Full documentation index: [English](docs/README.md) · [Français](docs/README.f
 
 ## Related repositories
 
-- **Frontend, this repository:** [petitboura/classinus-frontend](https://github.com/petitboura/classinus-frontend)
-- **Backend API:** [petitboura/classinus-backend](https://github.com/petitboura/classinus-backend)
+- **Frontend, this repository:** [granink/classinus-frontend](https://github.com/granink/classinus-frontend)
+- **Backend API:** [granink/classinus-backend](https://github.com/granink/classinus-backend)
 
 Implementation details belong in `docs/` or next to the relevant code. This README is the project's entry point.
