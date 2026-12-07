@@ -33,7 +33,6 @@ Central entry point for all Classinus frontend documentation. English is the def
 
 ## Project history and specifications
 
-- [Branch consolidation, 31 October 2026](./project-history/BRANCHES-CONSOLIDATION-2026-10-31.md)
 - [Higgsfield catalogue status](./status/HIGGSFIELD_TODO.md)
 - [Referral and free image credits, step 5](./chantiers/parrainage-credits-images.md)
 - [Public skills (catalogue and My skills)](./chantiers/skills-publics/README.md)
